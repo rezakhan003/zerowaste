@@ -1,20 +1,33 @@
-=== Wasteless ===
+=== ZeroWaste Lifestyle Pro ===
 
-Contributors: automattic
-Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+Contributors: zerowastethemestudio
+Tags: sustainability, zero-waste, eco-friendly, modern, responsive, accessibility-ready, custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-patterns, full-site-editing, performance-optimized, green-technology
 
-Requires at least: 4.5
-Tested up to: 5.4
-Requires PHP: 5.6
-Stable tag: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.0
+Stable tag: 2.0.0
 License: GNU General Public License v2 or later
 License URI: LICENSE
 
-A starter theme called Wasteless.
+A premium WordPress theme designed for zero-waste lifestyle enthusiasts and sustainability advocates.
 
 == Description ==
 
-resource blog dedicated to zero-waste advice.
+ZeroWaste Lifestyle Pro is a cutting-edge WordPress theme specifically designed for the zero-waste community. This theme combines modern 2025 design aesthetics with powerful functionality to help you create engaging content about sustainable living, eco-friendly practices, and zero-waste lifestyle tips.
+
+Features:
+* Modern, responsive design optimized for 2025 web standards
+* Custom post types for Zero-Waste Tips, Eco Recipes, and DIY Guides
+* Sustainability tracking dashboard
+* Advanced performance optimization with lazy loading and critical CSS
+* Full accessibility compliance (WCAG 2.1 AA)
+* Custom Gutenberg block patterns for eco-content
+* WooCommerce integration for eco-friendly product sales
+* Multi-language ready with complete translation support
+* Carbon footprint calculator widget
+* Eco-challenge management system
+* Social sharing optimized for sustainability content
 
 == Installation ==
 
